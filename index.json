@@ -1,0 +1,127 @@
+{
+  "library": "Neo Retro Station",
+  "format": "opus-48k",
+  "fileCount": 20,
+  "files": [
+    {
+      "file": "0000_bubbles2L.opus",
+      "name": "0000_bubbles2L",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_bubbles2L.opus",
+      "size": 9837
+    },
+    {
+      "file": "0001_bubbles2R.opus",
+      "name": "0001_bubbles2R",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0001_bubbles2R.opus",
+      "size": 9838
+    },
+    {
+      "file": "0000_BambooLoop-v21L.opus",
+      "name": "0000_BambooLoop-v21L",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_BambooLoop-v21L.opus",
+      "size": 2793
+    },
+    {
+      "file": "0001_BambooLoop-v21R.opus",
+      "name": "0001_BambooLoop-v21R",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0001_BambooLoop-v21R.opus",
+      "size": 2751
+    },
+    {
+      "file": "0000_Strings_F4L.opus",
+      "name": "0000_Strings_F4L",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_Strings_F4L.opus",
+      "size": 12321
+    },
+    {
+      "file": "0001_Strings_F4R.opus",
+      "name": "0001_Strings_F4R",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0001_Strings_F4R.opus",
+      "size": 12459
+    },
+    {
+      "file": "0002_Strings_C6R.opus",
+      "name": "0002_Strings_C6R",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0002_Strings_C6R.opus",
+      "size": 12777
+    },
+    {
+      "file": "0003_Strings_C6L.opus",
+      "name": "0003_Strings_C6L",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0003_Strings_C6L.opus",
+      "size": 12611
+    },
+    {
+      "file": "0004_Strings_D_5L.opus",
+      "name": "0004_Strings_D_5L",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0004_Strings_D_5L.opus",
+      "size": 13108
+    },
+    {
+      "file": "0005_Strings_D_5R.opus",
+      "name": "0005_Strings_D_5R",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0005_Strings_D_5R.opus",
+      "size": 13204
+    },
+    {
+      "file": "0000_WindchimesR.opus",
+      "name": "0000_WindchimesR",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_WindchimesR.opus",
+      "size": 9316
+    },
+    {
+      "file": "0001_WindchimesL.opus",
+      "name": "0001_WindchimesL",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0001_WindchimesL.opus",
+      "size": 9359
+    },
+    {
+      "file": "0000_Pan_FluteL.opus",
+      "name": "0000_Pan_FluteL",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_Pan_FluteL.opus",
+      "size": 12115
+    },
+    {
+      "file": "0001_Pan_FluteR.opus",
+      "name": "0001_Pan_FluteR",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0001_Pan_FluteR.opus",
+      "size": 11616
+    },
+    {
+      "file": "0000_Cls_Guitar.opus",
+      "name": "0000_Cls_Guitar",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_Cls_Guitar.opus",
+      "size": 5478
+    },
+    {
+      "file": "0000_Elec_Guitar.opus",
+      "name": "0000_Elec_Guitar",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_Elec_Guitar.opus",
+      "size": 3932
+    },
+    {
+      "file": "0000_VSCO2_GlockenR.opus",
+      "name": "0000_VSCO2_GlockenR",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_VSCO2_GlockenR.opus",
+      "size": 8026
+    },
+    {
+      "file": "0001_VSCO2_GlockenL.opus",
+      "name": "0001_VSCO2_GlockenL",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0001_VSCO2_GlockenL.opus",
+      "size": 8158
+    },
+    {
+      "file": "0000_VSCO2_HarpR.opus",
+      "name": "0000_VSCO2_HarpR",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0000_VSCO2_HarpR.opus",
+      "size": 4987
+    },
+    {
+      "file": "0001_VSCO2_HarpL.opus",
+      "name": "0001_VSCO2_HarpL",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-neoret/main/0001_VSCO2_HarpL.opus",
+      "size": 4998
+    }
+  ]
+}
